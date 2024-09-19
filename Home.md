@@ -8,4 +8,4 @@ Welcome to the TGFM wiki! TGFM is a package to fine-map causal tissues and genes
 
 **4. Learn TGFM tissue-specific prior** Leverage genome-wide information to learn the contribution of each tissue on the disease/trait and the contribution of non-mediated variants on the disease/trait.
 
-**5. Run TGFM** We can now run TGFM on any region of the genome.
+**5. Run TGFM** We can now run TGFM on any region of the genome and calculate PIP inclusion probabilities for gene-tissue pairs, genes, and non-mediated genetic variants.
